@@ -1,0 +1,2 @@
+def shark(pontoon_distance, shark_distance, you_speed, shark_speed, dolphin):
+    return "Alive!" if pontoon_distance * shark_speed / (2 if dolphin else 1) < shark_distance * you_speed else "Shark Bait!"
